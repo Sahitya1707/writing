@@ -95,3 +95,9 @@ Basnet (Jamuna's माइत): mother (living), Hari (b. 2050, brother)
 - WhatsApp chat from 2074 (IMO before; that phone fell in the पँधेरो). Call lengths: 1 hr 42 min (Poush 2074) → 48/35 min (2076) → 12 min and many missed calls (2077) → 6/4 min (2079) → 3 min (2080), plus “पठाएँ” / “आयो” monthly.
 - थुम्के बाजे: chair of the jeep-road users' committee.
 - Ward office is ahead along the bazaar road, downhill from the house.
+- Govinda's gifts (ch3): perfume for Jamuna (kept unopened on the shelf under his father's photo at the village house), a phone for Aayush (two cameras; Aayush's own has three; kept in its box in his school bag), a "pashmina" shawl for Aama (in her trunk, "for my funeral"), a duty-free bottle for Padam (opened on tika day). Tika dakshina: Govinda gave Aama Rs 10,000 in a bank band; she tucked it in her patuka uncounted.
+- Govinda's sisters: Laxmi (Chitwan), Kamala (Dhadingbesi); both on video call at tika.
+- Village neighbours: कैला काका (elder; needles Govinda about Jamuna's income), साइँली भाउजू and her two boys (youngest aged 5).
+- Govinda's public announcement (tika day, 26 Asoj 2081): home for good; a hardware shop (cement, rods, pipes, fittings) in the bazaar house's shutter.
+- Aama sleeps downstairs; the stair to the upper floor is shut with an old door; she has not been upstairs since 2072.
+- Jamuna and Aayush went down by the last jeep (5 pm) on tika day; Jamuna's maiti tika with Hari the next day. Govinda stayed the night with Aama.

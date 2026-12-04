@@ -47,7 +47,7 @@ Tell Sahitya in one or two lines where things stand and what the next step is be
 
 ## 3. Rules that are easy to miss
 - **Keep novels separate.** Use only the novel's own folder plus the shared language references. Never carry a name, place or object across novels.
-- **One chapter at a time.** Draft, review (G9 scorecard), deliver, then wait for Sahitya's verdict.
+- **Batches of three chapters.** Draft and review (G9 scorecard) each chapter, deliver three, then wait for Sahitya's verdict on the batch.
 - **Continuity check after every 3 chapters** (the novel's CONTINUITY.md) and update CHARACTER_KNOWLEDGE.md.
 - **Never invent a reference.** If a number doesn't match, check the file (and the archive for 28 Nov numbering).
 - **Honest reading status.** Fully / Partly / Sampled / Not read: never claim more.

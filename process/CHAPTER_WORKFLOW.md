@@ -1,6 +1,6 @@
 # Chapter workflow
 
-How one chapter goes from plan to the repo. Sahitya's rule (4 Dec 2026): **one chapter at a time**, each delivered for review before the next is started.
+How one chapter goes from plan to the repo. Sahitya's rule (4 Dec 2026, revised the same day): chapters are drafted and delivered in **batches of three**, reviewed together. Each chapter still goes through G7–G9 on its own and gets its own pull request. With each batch, explain in plain words what happens next, why it's interesting, how it will be written and where the story is heading.
 
 ## The loop
 1. **Orient.** Read the novel's `00_STATUS.md`, the chapter's entry in `OUTLINE.md`, `CHARACTER_KNOWLEDGE.md` (who knows what by now) and `STYLE_GUIDE.md`.
@@ -10,7 +10,7 @@ How one chapter goes from plan to the repo. Sahitya's rule (4 Dec 2026): **one c
 5. **Update the novel's files:** chapter log and decision log in `00_STATUS.md`; new names, places, facts in `BIBLE.md`; secrets in `CHARACTER_KNOWLEDGE.md`.
 6. **Deliver** the chapter and its scorecard to Sahitya.
 7. **Commit** (see below).
-8. **Wait for the verdict.** Record it in the decision log ("Ch3: approved" or the notes). Revise if asked (G10) and commit the revision.
+8. **Wait for the verdict** (after each batch of three). Record it in the decision log ("Ch3: approved" or the notes). Revise if asked (G10) and commit the revision.
 9. **Every 3 chapters:** run the continuity check in `CONTINUITY.md` and log it.
 10. **End of each part:** G11 part review.
 

@@ -5,6 +5,12 @@ Entries before 4 Dec 2026 were rebuilt from the studio's own records (RESEARCH_P
 
 ---
 
+## 2026-12-04 · फर्केको मान्छे · Chapter 3 drafted; continuity check 1
+- **Done:** ch3 टीका (Govinda, close third; ~2,250 words) with [plan](nepali/novels/pharkeko-manchhe/chapters/ch03_plan.md) and [G9 review](nepali/novels/pharkeko-manchhe/chapters/ch03_review.md). Continuity check 1 (ch1–3) run and logged in [CONTINUITY.md](nepali/novels/pharkeko-manchhe/CONTINUITY.md); small fixes in ch1 and ch2 (ward direction, pronoun clarity). BIBLE, CHARACTERS and CHARACTER_KNOWLEDGE updated.
+- **Decisions:** pace changed from one chapter at a time to **batches of three** (Sahitya); ch1–3 to be reviewed together.
+- **Status:** awaiting Sahitya's review of ch1–3.
+- **Next:** revise from Sahitya's notes → ch4–6 → choose the ending after ch6.
+
 ## 2026-12-04 · Repo · Writing studio moved into GitHub
 - **Done:** every file from the project's shared folder (`novel-studio/`) and the original knowledge pack (28 Nov) organised into this repo: `process/`, `nepali/{references,craft,genres,sources,concepts,novels}`, `archive/`. READMEs at every level, [CLAUDE.md](CLAUDE.md) start guide, genre index, chapter workflow, session-log convention, new-novel and new-language guides, sync script.
 - **Changed in content:** nothing, except the link paths in the hub's file table (files moved to `craft/` and `sources/`).

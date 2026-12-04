@@ -102,3 +102,5 @@ Names used only in this novel. Do not reuse them in अर्काकी आम
 | Govinda ↔ Dipak | तँ / दाइ, तपाईं | none |
 | Jamuna ↔ Saraswati | तिमी, mutual; दिदी from Saraswati | none |
 | Jamuna ↔ Hari | तँ (to him) / दिदी, तिमी | none |
+| Kaila kaka (neighbour elder) → Govinda | तिमी | none |
+| Aayush → Aama | (no line yet; plan: हजुरआमा, तिमी) | none |

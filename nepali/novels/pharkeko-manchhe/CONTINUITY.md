@@ -17,7 +17,7 @@ Run after chapters **3, 6, 9, 12, 15, 18 and 20**. Each check reads the last thr
 ## Log
 | Check | Chapters | Date | Problems found | Fixed in | Source files updated |
 |---|---|---|---|---|---|
-| 1 | 1–3 | | | | |
+| 1 | 1–3 | 4 Dec 2026 | (a) ch3: Aama's narration verbs drifted (थिइनन्, गएको) → fixed to honorific. (b) ch3: “बाह्र वर्ष” for the father's years after India contradicted BIBLE (~26 years) → number removed. (c) ch1 and ch2: ward office direction (“माथितिर”) while she walks downhill → “अगाडितिर”. (d) ch3: two उसको/उसका that could mean either spouse → names. (e) Repeated habit across ch1–3: “केही भनेन/भन्नुभएन” (9 uses) → cut to 6; “जस्तो/जसरी” similes trimmed in ch1 and ch3. (f) Dates check: arrival ~12 Asoj, instalment 15 Asoj, tika 26 Asoj ✓. Money: Rs 34,000 instalment, Rs 4,10,000 left ✓. Watch untouched ✓. Address map: all lines ✓ (Kaila kaka → Govinda तिमी, a supporting elder, added to map). Knowledge: Aama already knows the land is in Jamuna's name (S4) — added. | ch1, ch2, ch3 | CHARACTERS (Kaila kaka), CHARACTER_KNOWLEDGE (Aama knows S4), BIBLE (gifts, swing, sisters) |
 | 2 | 4–6 | | | | |
 | 3 | 7–9 | | | | |
 | 4 | 10–12 | | | | |

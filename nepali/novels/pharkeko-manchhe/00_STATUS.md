@@ -3,11 +3,11 @@
 **Read this first in any new thread about this novel.** This novel is separate from अर्काकी आमा and every other studio novel: use only the files in this folder plus the shared `references/`.
 
 ## Where we are
-- **Gate:** G0–G6 accepted (4 Dec 2026) by Sahitya's choice to "decide the ending after Part 1". Ch1 drafted (G7 plan, G8 draft, G9 review in chapters/). Ch1 approved. Ch2 drafted. **Awaiting Sahitya's verdict on ch2.**
-- **Pace:** one chapter at a time (Sahitya, 4 Dec 2026). Send each chapter with its review and wait for the verdict before the next.
+- **Gate:** G0–G6 accepted (4 Dec 2026) by Sahitya's choice to "decide the ending after Part 1". Ch1 drafted (G7 plan, G8 draft, G9 review in chapters/). Ch1 approved. Ch2 and ch3 drafted; continuity check 1 done. **Awaiting Sahitya's review of ch1–3 together.**
+- **Pace:** batches of three chapters (Sahitya, 4 Dec 2026, replacing one at a time). With each batch, explain what happens next, why it's interesting, how it'll be written and where the story is heading.
 - **Ending:** to be chosen after ch6 (stay and rebuild vs leave openly for Croatia).
-- **Next step:** Sahitya's notes on ch2 → revise if needed → ch3, then continuity check 1 (ch1–3).
-- **Chapters drafted:** 2 of 20.
+- **Next step:** Sahitya's notes on ch1–3 → revise → ch4–6 as the next batch → choose the ending.
+- **Chapters drafted:** 3 of 20.
 
 ## Working agreement
 - Sahitya chose this concept from five market-oriented ideas on 4 Dec 2026 and asked that it not be built from their own life.
@@ -23,6 +23,7 @@
 | 4 Dec 2026 | Pace | One chapter at a time (Sahitya) | Judge each before the next |
 | 4 Dec 2026 | Ch1 | Approved ("its good") | — |
 | 4 Dec 2026 | Outline | Added the couple's history (water-pot memory and shrinking call log, ch2) and a quiet tender scene (fuse night, ch7), at Sahitya's request; checked that the arc still runs strangers → glimpse → break → earned closeness | E22; makes the ch10 midpoint hurt more |
+| 4 Dec 2026 | Pace | Batches of three; review ch1–3 together (Sahitya) | Replaces one at a time |
 | 4 Dec 2026 | G1–G6 | Accepted: alternating Jamuna first person / Govinda close third; 20 chapters in 3 parts named after the watch; the watch on Doha time as the central image; climax at ch14 (the public hearing) | Scores and reasons in 01_PLAN.md |
 
 ## Chapter logs
@@ -40,3 +41,8 @@
 - New names/places/facts: थुम्के बाजे (chair of the road users' committee); Govinda's bus broke down at Malekhu; he has started smoking again (he said he'd quit four years ago); IMO before WhatsApp (from 2074), her old phone lost in the पँधेरो; the road was dug in 2078 and cut in three places by this monsoon; gabions; श्रमदान after Dashain; loan figures: principal repaid Rs 5,90,000, Rs 4,10,000 left, next instalment 15 Asoj, Rs 34,000; till holds Rs 19,200; Saraswati owes Rs 400; Jamuna borrowed from the savings group last month; Jamuna never calls Aayush तँ.
 - Threads opened: the passbook; the missed calls of 2077; Keshav; Govinda's smoking.
 - Word count: ~2,450.
+
+### Ch3 log: 4 Dec 2026
+- What happened: tika day at the village. The jeep up the road (Govinda credits the government). The crack, three to four fingers wide. Aama gives him tika first as घरमुली; he gives her Rs 10,000; she teases Jamuna (“राम्री भइस्, सदस्य भएपछि”). Gifts that shrink (perfume, phone, shawl “for my funeral”, a bottle for Padam). Aayush stops the swing with his feet. Govinda chops meat like a camp cook; Jamuna mentions the post-Dashain orders. Provoked by Kaila kaka, Govinda announces he's home for good and will open a hardware shop in the shutter; Aayush looks at him for the first time, then at his mother; Jamuna's ladle stops. Jamuna and Aayush leave by jeep; at night Aama: the grant she refused, “त्यो घर बुहारीको हो”, his father's identical promise, her fingers in the crack.
+- What changed: a public promise (spine choice 1); Jamuna knows his plan for her shutter; the father's return planted.
+- Word count: ~2,250.

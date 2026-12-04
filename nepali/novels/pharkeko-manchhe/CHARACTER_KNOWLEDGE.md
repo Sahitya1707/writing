@@ -24,10 +24,10 @@ Columns: G = Govinda, J = Jamuna, A = Aayush, M = Aama, K = Keshav, S = Saila, P
 
 | Ch | S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| start | G,S | G,S | G | J; G p (heard "हुन्छ" on the phone in 2075) | J | J, Hari | J (unadmitted) | – | – | G |
+| start | G,S | G,S | G | J, M; G p (heard "हुन्छ" on the phone in 2075) | J | J, Hari | J (unadmitted) | – | – | G |
 | 1 (drafted) | Rd p (Saila asks about "the money"; Govinda pauses it) | – | – | – | Rd p (calendar's 15th; cooperative sign) | – | – | – | – | – |
 | 2 (drafted) | Rd p (2077: missed calls but money every month) | | | Rd | **Rd K** (passbook) | | Rd p (Keshav introduced; she likes the work) | | | |
-| 3 | | | | | | | | | | |
+| 3 (drafted) | | | | G told by Aama (“बुहारीको हो”), dismisses it | | | | | | |
 | 4 | | | | **G K** | | | | | | |
 | 5 | | | | | | | P (gossip, false); G p | **G, Dipak; Rd** | | |
 | 6 | J p (sees the paper) | | J p (sees pills, not what for) | | | G p (Hari's line, not understood) | | | | |
